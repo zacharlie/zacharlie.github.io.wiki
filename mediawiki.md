@@ -1,0 +1,1 @@
+This is a page made from a MediaWiki Link from the [wiki homepage](wiki).
