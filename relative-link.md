@@ -1,0 +1,1 @@
+Will this link create a [nested page](nested-page) or just a new page at the wiki root?
